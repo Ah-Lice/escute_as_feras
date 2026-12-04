@@ -151,7 +151,7 @@ escute_as_feras/
 ## Como Rodar o Projeto
 
 ### Pré-requisitos
-- Java 17+
+- Java 25 (LTS)
 - Node.js 18+
 - MySQL 8+
 - Angular CLI
